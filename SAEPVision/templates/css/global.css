@@ -1,0 +1,72 @@
+@font-face { font-family: 'Inter'; font-weight: 400; src: url('../assets/fonts/Inter_24pt-Regular.ttf') format('truetype'); }
+@font-face { font-family: 'Inter'; font-weight: 600; src: url('../assets/fonts/Inter_24pt-SemiBold.ttf') format('truetype'); }
+@font-face { font-family: 'Inter'; font-weight: 700; src: url('../assets/fonts/Inter_24pt-Bold.ttf') format('truetype'); }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --white: #FFFFFF;
+  --black: #000000;
+  --red: #FF0000;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--white);
+  color: var(--black);
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+.ico {
+  display: inline-block;
+  background-color: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
+}
+
+.icoClose { --icon: url('../assets/icons/close.svg'); width: 20px; height: 20px; }
+.icoSearch { --icon: url('../assets/icons/lupa.svg'); width: 22px; height: 22px; }
+.icoHeart { --icon: url('../assets/icons/coracao.svg'); width: 25px; height: 24px; }
+.icoTrash { --icon: url('../assets/icons/lixeira.svg'); width: 22px; height: 22px; }
+
+.errorText {
+  color: var(--red);
+  font-size: 14px;
+  min-height: 20px;
+  margin: 4px 0 0;
+}
+
+
+.btnLogin {
+  background-color: var(--black);
+  color: var(--white);
+  border: 1px solid var(--black);
+}
+
+.btnLogin:hover {
+  background-color: var(--black);
+  color: var(--white);
+}
+
+.btnCancel {
+  background-color: transparent;
+  color: var(--black);
+  border: 1px solid var(--black);
+}
+
+.btnClose {
+  background: none;
+  border: 0;
+  color: var(--black);
+  display: flex;
+  padding: 6px;
+}

@@ -1,0 +1,145 @@
+@import url(global.css);
+
+.headerSite {
+  background-color: var(--black);
+  color: var(--white);
+}
+
+.company img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+}
+
+.company h1 {
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.company h1 span {
+  color: var(--red);
+}
+
+.btnOpenLogin {
+  background-color: var(--red);
+  color: var(--white);
+  border: 1px solid var(--red);
+  font-weight: 600;
+}
+
+.btnHeader {
+  background-color: transparent;
+  color: var(--white);
+  border: 1px solid var(--white);
+}
+
+.btnHeader:disabled {
+  opacity: 0.4;
+}
+
+.userPhoto {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border: 2px solid var(--red);
+}
+
+.searchInput {
+  border: 1px solid var(--black);
+  max-width: 480px;
+}
+
+.btnSearch {
+  background-color: var(--white);
+  color: var(--black);
+  border: 1px solid var(--black);
+  display: flex;
+  align-items: center;
+}
+
+
+.photoCard {
+  border: 1px solid var(--black);
+  overflow: hidden;
+  height: 100%;
+}
+
+.photoCard img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}
+
+.photoCard small {
+  color: #444;
+}
+
+.btnLike {
+  background: none;
+  border: 0;
+  color: var(--black);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btnLike.liked {
+  color: var(--red);
+}
+
+.btnDelete {
+  background: none;
+  border: 0;
+  color: var(--red);
+  display: flex;
+  padding: 4px;
+}
+
+.footerSite {
+  background-color: var(--black);
+  color: var(--white);
+}
+
+.footerSite img {
+  width: 28px;
+  height: 28px;
+}
+
+.sideMenu {
+  border-left: 2px solid var(--black);
+}
+
+.sideMenu img {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border: 3px solid var(--red);
+}
+
+.btnMyPublications {
+  width: 100%;
+  background-color: var(--white);
+  color: var(--black);
+  font-weight: 700;
+  border: 0;
+  border-top: 2px solid var(--red);
+  border-bottom: 2px solid var(--red);
+  border-radius: 0;
+  padding: 12px;
+}
+
+.modalSaep {
+  border: 2px solid var(--black);
+}
+
+.modalSaep label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.modalSaep input {
+  border: 1px solid var(--black);
+}
